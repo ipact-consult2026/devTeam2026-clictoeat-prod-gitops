@@ -22,7 +22,7 @@ spec:
     spec:
       containers:
         - name: landing-page
-          image: ipactconsult2026dockerhubadmin/htmlapp:v3.0.9-prod
+          image: ipactconsult2026dockerhubadmin/htmlapp:v3.0.9-prod-43
           imagePullPolicy: Always
           ports:
             - containerPort: 80
