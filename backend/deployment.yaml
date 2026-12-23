@@ -22,7 +22,7 @@ spec:
     spec:
       containers:
         - name: ordear-backend
-          image: ipactconsult2026dockerhubadmin/clictoeat-backend:v3.0.3-prod-99
+          image: ipactconsult2026dockerhubadmin/clictoeat-backend:v3.0.3-prod-100
           imagePullPolicy: Always
           ports:
             - containerPort: 5555
