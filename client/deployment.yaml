@@ -22,7 +22,7 @@ spec:
     spec:
       containers:
         - name: ordear-webclient
-          image: ipactconsult2026dockerhubadmin/clictoeatfrontclient:v3.0.5-prod
+          image: ipactconsult2026dockerhubadmin/clictoeatfrontclient:v3.0.5-prod-106
           imagePullPolicy: Always
           ports:
             - containerPort: 5173
