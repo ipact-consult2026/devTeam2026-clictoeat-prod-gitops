@@ -22,7 +22,7 @@ spec:
     spec:
       containers:
         - name: ordear-super
-          image: ipactconsult2026dockerhubadmin/clictoeat-super:v1.1.8-prod-40
+          image: ipactconsult2026dockerhubadmin/clictoeat-super:v1.1.8-prod-41
           imagePullPolicy: Always
           ports:
             - containerPort: 80
