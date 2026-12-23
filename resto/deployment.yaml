@@ -22,7 +22,7 @@ spec:
     spec:
       containers:
         - name: ordearfrontresto
-          image: ipactconsult2026dockerhubadmin/clictoeatfrontresto:v2.0.9-prod
+          image: ipactconsult2026dockerhubadmin/clictoeatfrontresto:v2.0.9-prod-90
           imagePullPolicy: Always
           ports:
             - containerPort: 80
