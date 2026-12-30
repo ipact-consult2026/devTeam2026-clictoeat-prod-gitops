@@ -22,7 +22,7 @@ spec:
     spec:
       containers:
         - name: ordearfrontwaiter
-          image: ipactconsult2026dockerhubadmin/clictoeatfrontwaiter:v2.0.0-prod-1
+          image: ipactconsult2026dockerhubadmin/clictoeatfrontwaiter:v2.0.0-prod-4
           imagePullPolicy: Always
           ports:
             - containerPort: 80
